@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# AWS credentials - NEVER commit these
+.aws/
+credentials
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
